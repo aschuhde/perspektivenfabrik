@@ -56,3 +56,5 @@ appsettings.override.json
 cert.env
 global-access-token.env
 .codegpt
+k8s_myloc/
+tmp.yaml
