@@ -1,4 +1,4 @@
-import { Component, model } from '@angular/core';
+import { Component, model, ChangeDetectionStrategy } from '@angular/core';
 import {FormControl, FormGroup, FormsModule, ReactiveFormsModule} from '@angular/forms';
 import { MatDatepickerModule} from '@angular/material/datepicker';
 import { MatFormFieldModule } from '@angular/material/form-field';
@@ -12,6 +12,7 @@ import { provideLuxonDateAdapterFullDate } from '../../tools/language-tools';
   imports: [MatFormFieldModule, MatDatepickerModule, FormsModule, ReactiveFormsModule, TranslateModule],
   templateUrl: './date-picker-range.component.html',
   styleUrl: './date-picker-range.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   providers: [provideLuxonDateAdapterFullDate()]
 })
 export class DatePickerRangeComponent {

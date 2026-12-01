@@ -1,4 +1,4 @@
-import {Component, OnInit} from '@angular/core';
+import {Component, OnInit, ChangeDetectionStrategy} from '@angular/core';
 import {FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import {ActivatedRoute, Router} from '@angular/router';
 import { AuthorizationService } from '../../services/auth.service';
@@ -20,6 +20,7 @@ import {
     imports: [ReactiveFormsModule, MatFormField, MatLabel, MatInput, TranslateModule, MatIcon, FooterComponent, NavigationBarFullComponent],
     templateUrl: './login.component.html',
     styleUrl: './login.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     providers: [AuthorizationService]
 })
 export class LoginComponent implements OnInit{

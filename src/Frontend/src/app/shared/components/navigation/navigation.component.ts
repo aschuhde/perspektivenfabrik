@@ -1,4 +1,4 @@
-import { Component, HostBinding, inject, input, PLATFORM_ID } from '@angular/core';
+import { Component, HostBinding, inject, input, PLATFORM_ID, ChangeDetectionStrategy } from '@angular/core';
 import { LanguageSwitchComponent } from '../language-switch/language-switch.component';
 import { TranslateModule } from '@ngx-translate/core';
 import { UserAreaComponent } from '../user-area/user-area.component';
@@ -9,6 +9,7 @@ import { isPlatformBrowser } from '@angular/common';
   selector: 'app-navigation',
   imports: [LanguageSwitchComponent, TranslateModule, UserAreaComponent],
   templateUrl: './navigation.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './navigation.component.scss'
 })
 export class NavigationComponent {

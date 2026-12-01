@@ -1,4 +1,4 @@
-import { Component, inject, model, output } from '@angular/core';
+import { Component, inject, model, output, ChangeDetectionStrategy } from '@angular/core';
 import { MatDialog } from '@angular/material/dialog';
 import { MatIcon } from '@angular/material/icon';
 import { FormsModule } from '@angular/forms';
@@ -10,6 +10,7 @@ import { TranslateModule } from '@ngx-translate/core';
   selector: 'app-input-requirement-material',
   imports: [FormsModule, MatIcon, TranslateModule],
   templateUrl: './input-requirement-material.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './input-requirement-material.component.scss'
 })
 export class InputRequirementMaterialComponent {

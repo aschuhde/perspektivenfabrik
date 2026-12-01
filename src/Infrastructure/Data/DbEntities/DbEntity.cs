@@ -8,12 +8,9 @@ public class DbEntity : DbEntityWithId
 {
     public DateTimeOffset CreatedOn { get; set; } = DateTimeOffset.UtcNow;
 
-    [DeleteBehavior(DeleteBehavior.NoAction)]
     public DbEntityPersonCreatedByConnection? CreatedBy { get; set; }
     public DateTimeOffset LastModifiedOn { get; set; } = DateTimeOffset.UtcNow;
-    [DeleteBehavior(DeleteBehavior.NoAction)]
     public DbEntityPersonLastModifiedByConnection? LastModifiedBy { get; set; }
-    [DeleteBehavior(DeleteBehavior.NoAction)]
     public DbModificationHistoryConnection? History { get; set; }
 
     public override void UpdateToTarget(DbEntityWithId target)

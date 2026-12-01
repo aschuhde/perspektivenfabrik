@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import {UserAreaNavigationComponent} from "../../components/user-area-navigation/user-area-navigation.component";
 import {
   NavigationBarFullComponent
@@ -15,6 +15,7 @@ import {FooterComponent} from "../../../home/components/footer/footer.component"
     FooterComponent
   ],
   templateUrl: './my-projects-page.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './my-projects-page.component.scss'
 })
 export class MyProjectsPageComponent {

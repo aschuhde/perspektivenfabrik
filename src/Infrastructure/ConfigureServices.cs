@@ -9,7 +9,6 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Quartz;
-using Quartz.AspNetCore;
 
 namespace Infrastructure;
 
@@ -43,7 +42,9 @@ public static class ConfigureServices
             if (environment.IsDevelopment())
                 builder.EnableSensitiveDataLogging();
         });
-        services.AddHealthChecks().AddDbContextCheck<ApplicationDbContext>();
+        services.AddHealthChecks()
+            .AddDbContextCheck<ApplicationDbContext>()
+            .AddQuartz();
         
         services.AddQuartz(q =>
         {
@@ -51,10 +52,10 @@ public static class ConfigureServices
             q.AddTrigger(x => x.ForJob(NotificationJob.Id)
               .WithIdentity(NotificationJob.TriggerId)
               .WithSimpleSchedule(y => y.RepeatForever()
-                .WithIntervalInSeconds(5)));
+                .WithInterval(TimeSpan.FromSeconds(5))));
         });
         
-        services.AddQuartzServer(options =>
+        services.AddQuartzHostedService(options =>
         {
           options.WaitForJobsToComplete = true;
         });

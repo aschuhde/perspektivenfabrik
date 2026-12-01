@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 import { LanguageService } from '../../../../core/services/language-service.service';
 import {
   NavigationBarFullComponent
@@ -12,6 +12,7 @@ import {FooterComponent} from "../../components/footer/footer.component";
     FooterComponent
   ],
   templateUrl: './privacy-policy.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './privacy-policy.component.scss'
 })
 export class PrivacyPolicyComponent {

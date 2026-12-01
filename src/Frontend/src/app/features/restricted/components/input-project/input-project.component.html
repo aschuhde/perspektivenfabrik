@@ -343,7 +343,7 @@
                     <div class="right-bar-container-first" style="text-align: center;">
                         
                         @if(projectSaveContext()?.hasChanges ?? false){
-                            @if(projectSaveContext()?.lastSave !== null){
+                            @if($safeNavigationMigration(projectSaveContext()?.lastSave) !== null){
                                 <span class="only-desktop">
                                     <mat-icon fontIcon="info"></mat-icon> <span>{{ "input-project.last-saved" | translate }}: {{ formatTime(projectSaveContext()?.lastSave ?? null) }}</span>
                                 </span>

@@ -1,4 +1,4 @@
-﻿import { Component } from '@angular/core';
+﻿import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 import { RouterOutlet } from '@angular/router';
 import {TranslateModule} from "@ngx-translate/core";
@@ -9,6 +9,7 @@ import {BreakpointObserver, Breakpoints} from "@angular/cdk/layout";
     selector: 'app-root',
     imports: [RouterOutlet, TranslateModule],
     templateUrl: './app.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './app.component.scss'
 })
 export class AppComponent {

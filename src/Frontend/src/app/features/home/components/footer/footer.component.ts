@@ -1,4 +1,4 @@
-import { Component, HostBinding, input } from '@angular/core';
+import { Component, HostBinding, input, ChangeDetectionStrategy } from '@angular/core';
 
 import { TranslatePipe } from '@ngx-translate/core';
 import { MatIcon } from '@angular/material/icon';
@@ -10,6 +10,7 @@ import {GithubIconComponent} from "../../../../shared/components/github-icon/git
   selector: 'app-footer',
     imports: [TranslatePipe, InstaIconComponent, MatIcon, GithubIconComponent],
   templateUrl: './footer.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './footer.component.scss'
 })
 export class FooterComponent {

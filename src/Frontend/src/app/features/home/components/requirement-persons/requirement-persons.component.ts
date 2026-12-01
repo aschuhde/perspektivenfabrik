@@ -1,4 +1,4 @@
-import { Component, inject, input } from '@angular/core';
+import { Component, inject, input, ChangeDetectionStrategy } from '@angular/core';
 import {
   ApplicationModelsApiModelsApiRequirementSpecificationPerson
 } from "../../../../server/model/applicationModelsApiModelsApiRequirementSpecificationPerson";
@@ -16,6 +16,7 @@ import { AsyncPipe } from '@angular/common';
   selector: 'app-requirement-persons',
   imports: [MatIconModule, TranslateModule, AsyncPipe],
   templateUrl: './requirement-persons.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './requirement-persons.component.scss'
 })
 export class RequirementPersonsComponent {

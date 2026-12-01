@@ -1,4 +1,4 @@
-import {Component, CUSTOM_ELEMENTS_SCHEMA, ElementRef, ViewChild, model, effect, PLATFORM_ID, inject} from '@angular/core';
+import {Component, CUSTOM_ELEMENTS_SCHEMA, ElementRef, ViewChild, model, effect, PLATFORM_ID, inject, ChangeDetectionStrategy} from '@angular/core';
 import { GalleryImage } from '../../models/gallery-image';
 import { isPlatformBrowser } from '@angular/common';
 import { MatIcon } from '@angular/material/icon';
@@ -8,6 +8,7 @@ import { MatIcon } from '@angular/material/icon';
   imports: [MatIcon],
   templateUrl: './image-gallery.component.html',
   styleUrl: './image-gallery.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   schemas: [CUSTOM_ELEMENTS_SCHEMA]
 })
 export class ImageGalleryComponent {

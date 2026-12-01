@@ -1,4 +1,4 @@
-import { Component, inject, model, output } from '@angular/core';
+import { Component, inject, model, output, ChangeDetectionStrategy } from '@angular/core';
 import { ContactSpecificationType, ContactSpecification } from '../../models/contact-specification';
 import { FormsModule } from '@angular/forms';
 import { MatOption } from '@angular/material/core';
@@ -17,6 +17,7 @@ import {TranslationValue} from "../../../../shared/models/translation-value";
   selector: 'app-input-contact-specification',
     imports: [MatIcon, MatFormField, MatSelect, MatLabel, MatOption, MatInput, FormsModule, TranslateModule, MatInputTranslationsComponent],
   templateUrl: './input-contact-specification.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './input-contact-specification.component.scss'
 })
 export class InputContactSpecificationComponent {

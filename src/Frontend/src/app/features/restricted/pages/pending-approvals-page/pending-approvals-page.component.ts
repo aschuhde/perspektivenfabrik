@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import {
     NavigationBarFullComponent
 } from "../../../../shared/components/navigation-bar-full/navigation-bar-full.component";
@@ -15,6 +15,7 @@ import {PendingApprovalsComponent} from "../../components/pending-approvals/pend
         PendingApprovalsComponent
     ],
   templateUrl: './pending-approvals-page.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './pending-approvals-page.component.scss'
 })
 export class PendingApprovalsPageComponent {

@@ -1,4 +1,4 @@
-import { Component, model, output, inject } from '@angular/core';
+import { Component, model, output, inject, ChangeDetectionStrategy } from '@angular/core';
 import { LocationInput, LocationType } from '../../models/location-input';
 import { MatIcon } from '@angular/material/icon';
 import { MatFormField, MatLabel } from '@angular/material/form-field';
@@ -20,6 +20,7 @@ import {Language} from "../../../../core/types/general-types";
   selector: 'app-input-location',
     imports: [MatIcon, MatFormField, MatSelect, MatLabel, MatOption, MatInput, FormsModule, TranslateModule, MatInputTranslationsComponent],
   templateUrl: './input-location.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './input-location.component.scss'
 })
 export class InputLocationComponent {

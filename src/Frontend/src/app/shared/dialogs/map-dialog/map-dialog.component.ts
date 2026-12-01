@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 import { MapComponent } from '../../components/map/map.component';
 import { MAT_DIALOG_DATA, MatDialogActions, MatDialogClose, MatDialogContent, MatDialogTitle } from '@angular/material/dialog';
 import { FormsModule } from '@angular/forms';
@@ -13,6 +13,7 @@ import {MatInput, MatFormField, MatLabel} from '@angular/material/input';
   selector: 'app-map-dialog',
   imports: [MatInput, MatFormField, MatLabel, FormsModule, MatDialogTitle, MatDialogContent, MatDialogActions, MatDialogClose, MapComponent, TranslateModule, MatInputTranslationsComponent],
   templateUrl: './map-dialog.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './map-dialog.component.scss'
 })
 export class MapDialogComponent {

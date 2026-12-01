@@ -1,4 +1,4 @@
-import { Component, inject, model, output } from '@angular/core';
+import { Component, inject, model, output, ChangeDetectionStrategy } from '@angular/core';
 import { MatDialog } from '@angular/material/dialog';
 import { MatIcon } from '@angular/material/icon';
 import { MatFormField, MatLabel } from '@angular/material/form-field';
@@ -17,6 +17,7 @@ import { TranslateModule } from '@ngx-translate/core';
   selector: 'app-input-requirement-money',
     imports: [FormsModule, MatFormField, MatLabel, MatInput, MatIcon, MatSlideToggle, InputProjectTimeComponent, TranslateModule],
   templateUrl: './input-requirement-money.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './input-requirement-money.component.scss'
 })
 export class InputRequirementMoneyComponent {

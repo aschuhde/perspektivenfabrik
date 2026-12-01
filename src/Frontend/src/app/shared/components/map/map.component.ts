@@ -1,4 +1,4 @@
-import { Component, ElementRef, inject, input, output, PLATFORM_ID, ViewChild } from '@angular/core';
+import { Component, ElementRef, inject, input, output, PLATFORM_ID, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
 import {Marker} from 'leaflet';
 import idGenerator from '../../tools/id-generator';
@@ -18,6 +18,7 @@ import { HttpClient } from '@angular/common/http';
   selector: 'app-map',
   imports: [],
   templateUrl: './map.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './map.component.scss'
 })
 export class MapComponent {

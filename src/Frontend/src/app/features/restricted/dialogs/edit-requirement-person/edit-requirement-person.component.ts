@@ -1,5 +1,5 @@
 import { ENTER, COMMA, TAB } from '@angular/cdk/keycodes';
-import { Component, inject, model, output } from '@angular/core';
+import { Component, inject, model, output, ChangeDetectionStrategy } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { MatAutocompleteModule, MatAutocompleteSelectedEvent } from '@angular/material/autocomplete';
 import { MatChipsModule, MatChipInputEvent } from '@angular/material/chips';
@@ -27,6 +27,7 @@ import {LanguageService} from "../../../../core/services/language-service.servic
   selector: 'app-edit-requirement-person',
   imports: [FormsModule, MatFormField, MatLabel, MatInput, MatIcon, MatSelect, MatOption, MatAutocompleteModule, MatChipsModule, MatSlideToggle, InputProjectTimeComponent, InputLocationComponent, MatDialogTitle, MatDialogContent, MatDialogActions, MatDialogClose, TranslateModule],
   templateUrl: './edit-requirement-person.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './edit-requirement-person.component.scss'
 })
 export class EditRequirementPersonComponent {

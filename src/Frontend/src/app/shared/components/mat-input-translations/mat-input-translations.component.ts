@@ -1,4 +1,4 @@
-import { Component, inject, input, model } from '@angular/core';
+import { Component, inject, input, model, ChangeDetectionStrategy } from '@angular/core';
 import { TranslationValue } from '../../models/translation-value';
 import {MatFormField, MatInput, MatLabel } from '@angular/material/input';
 import { FormsModule } from '@angular/forms';
@@ -9,6 +9,7 @@ import { Language } from '../../../core/types/general-types';
   selector: 'app-mat-input-translations',
   imports: [MatInput, FormsModule, MatLabel, MatFormField],
   templateUrl: './mat-input-translations.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './mat-input-translations.component.scss'
 })
 export class MatInputTranslationsComponent {

@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 import {IconStarComponent} from "../../../../shared/components/icon-star/icon-star.component";
 import {
@@ -11,6 +11,7 @@ import {IconCloudComponent} from "../../../../shared/components/icon-cloud/icon-
   selector: 'app-our-mission',
   imports: [TranslatePipe, IconStarComponent, IconThreeHatsTiltedComponent, LogoComponent, IconCloudComponent],
   templateUrl: './our-mission.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './our-mission.component.scss'
 })
 export class OurMissionComponent {

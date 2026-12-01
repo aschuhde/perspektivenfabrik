@@ -1,4 +1,4 @@
-import {Component, inject} from '@angular/core';
+import {Component, inject, ChangeDetectionStrategy} from '@angular/core';
 import {ActivatedRoute} from "@angular/router";
 import {ApiService} from "../../../../server/api/api.service";
 import {ApplicationModelsApiModelsApiProject} from "../../../../server/model/applicationModelsApiModelsApiProject";
@@ -12,6 +12,7 @@ import {FooterComponent} from "../../../home/components/footer/footer.component"
   selector: 'app-preview-project-page',
     imports: [ProjectDetailComponent, NavigationBarFullComponent, FooterComponent],
   templateUrl: './preview-project-page.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './preview-project-page.component.scss'
 })
 export class PreviewProjectPageComponent {

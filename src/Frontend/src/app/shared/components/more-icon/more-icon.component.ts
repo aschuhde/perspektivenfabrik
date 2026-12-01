@@ -1,9 +1,10 @@
-import {Component, model} from '@angular/core';
+import {Component, model, ChangeDetectionStrategy} from '@angular/core';
 
 @Component({
   selector: 'app-more-icon',
   imports: [],
   templateUrl: './more-icon.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './more-icon.component.scss'
 })
 export class MoreIconComponent {

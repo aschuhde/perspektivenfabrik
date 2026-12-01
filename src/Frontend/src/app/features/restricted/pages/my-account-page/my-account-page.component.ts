@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import {
     NavigationBarFullComponent
 } from "../../../../shared/components/navigation-bar-full/navigation-bar-full.component";
@@ -15,6 +15,7 @@ import {MyAccountComponent} from "../../components/my-account/my-account.compone
         MyAccountComponent
     ],
   templateUrl: './my-account-page.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './my-account-page.component.scss'
 })
 export class MyAccountPageComponent {

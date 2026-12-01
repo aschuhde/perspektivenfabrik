@@ -1,4 +1,4 @@
-import {Component, ElementRef, inject, input, model, output, PLATFORM_ID, SimpleChanges, ViewChild} from '@angular/core';
+import {Component, ElementRef, inject, input, model, output, PLATFORM_ID, SimpleChanges, ViewChild, ChangeDetectionStrategy} from '@angular/core';
 import {FormsModule} from '@angular/forms';
 import {MatButtonModule} from '@angular/material/button';
 import {MatInputModule} from '@angular/material/input';
@@ -73,6 +73,7 @@ import {UrlService} from "../../../../core/services/url-service.service";
         TranslateModule, 
         MatInputTranslationsComponent],
     templateUrl: './input-project.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './input-project.component.scss'
 })
 export class InputProjectComponent {

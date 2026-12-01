@@ -8,8 +8,8 @@ public class NotificationJob(NotificationSenderService notificationSenderService
   public const string Id = nameof(NotificationJob);
   public const string TriggerId = $"{Id}-trigger";
   
-  public async Task Execute(IJobExecutionContext context)
+  public async ValueTask Execute(IJobExecutionContext context, CancellationToken cancellationToken = default)
   {
-      await notificationSenderService.SendPendingNotifications(context.CancellationToken);
+      await notificationSenderService.SendPendingNotifications(cancellationToken);
   }
 }

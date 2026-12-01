@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 import {RestrictedRouteNames} from "../../restricted-route-names";
 import { TranslatePipe } from '@ngx-translate/core';
 import {LogoutService} from "../../../../core/services/logout.service";
@@ -8,6 +8,7 @@ import {JWTTokenService} from "../../../../core/services/jwt-token.service";
   selector: 'app-user-area-navigation',
   imports: [TranslatePipe],
   templateUrl: './user-area-navigation.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './user-area-navigation.component.scss'
 })
 export class UserAreaNavigationComponent {

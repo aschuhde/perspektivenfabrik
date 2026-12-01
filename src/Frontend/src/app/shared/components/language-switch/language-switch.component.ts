@@ -1,4 +1,4 @@
-import { Component, inject, PLATFORM_ID } from '@angular/core';
+import { Component, inject, PLATFORM_ID, ChangeDetectionStrategy } from '@angular/core';
 import { LanguageService } from "../../../core/services/language-service.service";
 import { isPlatformBrowser } from '@angular/common';
 import { MatIcon } from '@angular/material/icon';
@@ -8,6 +8,7 @@ import { MatIcon } from '@angular/material/icon';
   selector: 'app-language-switch',
   imports: [MatIcon],
   templateUrl: './language-switch.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './language-switch.component.scss'
 })
 export class LanguageSwitchComponent {

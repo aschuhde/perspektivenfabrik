@@ -1,4 +1,4 @@
-import {Component, CUSTOM_ELEMENTS_SCHEMA, inject, input} from '@angular/core';
+import {Component, CUSTOM_ELEMENTS_SCHEMA, inject, input, ChangeDetectionStrategy} from '@angular/core';
 import {ApiService} from "../../../../server/api/api.service";
 import { ApiProjectModel } from '../../models/api-project-model';
 import {LocaleDataProvider} from "../../../../core/services/locale-data.service";
@@ -36,6 +36,7 @@ import {
   imports: [MoreIconComponent, MatIcon, TranslateModule],
   templateUrl: './project-list.component.html',
   styleUrl: './project-list.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   schemas: [CUSTOM_ELEMENTS_SCHEMA],
 })
 export class ProjectListComponent {

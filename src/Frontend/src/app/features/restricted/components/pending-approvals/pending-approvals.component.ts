@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 import {ProjectSectionComponent} from "../../../home/components/project-section/project-section.component";
 import {Router} from "@angular/router";
 import {JWTTokenService} from "../../../../core/services/jwt-token.service";
@@ -10,6 +10,7 @@ import {RestrictedRouteNames} from "../../restricted-route-names";
         ProjectSectionComponent
     ],
   templateUrl: './pending-approvals.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './pending-approvals.component.scss'
 })
 export class PendingApprovalsComponent {

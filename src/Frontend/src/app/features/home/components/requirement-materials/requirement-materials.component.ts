@@ -1,4 +1,4 @@
-import {Component, inject, input} from '@angular/core';
+import {Component, inject, input, ChangeDetectionStrategy} from '@angular/core';
 import {LocaleDataProvider} from "../../../../core/services/locale-data.service";
 import {stringEmptyPropagate} from "../../../../shared/tools/null-tools";
 import {joinWithConjunction} from "../../../../shared/tools/string-join-tools";
@@ -21,6 +21,7 @@ import {Language} from "../../../../core/types/general-types";
   selector: 'app-requirement-materials',
   imports: [MatIconModule, TranslateModule, AsyncPipe],
   templateUrl: './requirement-materials.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './requirement-materials.component.scss'
 })
 export class RequirementMaterialsComponent {

@@ -1,4 +1,4 @@
-import { Component, inject, model, output } from '@angular/core';
+import { Component, inject, model, output, ChangeDetectionStrategy } from '@angular/core';
 import { ProjectTimeInput, ProjectTimeType } from '../../models/project-time-input';
 import { MatDialog } from '@angular/material/dialog';
 import { MatIcon } from '@angular/material/icon';
@@ -18,6 +18,7 @@ import {Language} from "../../../../core/types/general-types";
   imports: [MatFormFieldModule, MatInputModule, MatIcon, MatSelect, MatOption, DatePickerComponent, MonthPickerComponent, DatePickerRangeComponent, TranslateModule],
   templateUrl: './input-project-time.component.html',
   styleUrl: './input-project-time.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   providers: []
 })
 export class InputProjectTimeComponent {

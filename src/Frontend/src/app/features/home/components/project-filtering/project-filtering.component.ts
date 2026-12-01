@@ -1,4 +1,4 @@
-import {Component, input} from '@angular/core';
+import {Component, input, ChangeDetectionStrategy} from '@angular/core';
 import {MatFormField, MatLabel} from "@angular/material/form-field";
 import {MatSelect} from "@angular/material/select";
 import {FormsModule} from "@angular/forms";
@@ -19,6 +19,7 @@ import { TranslateModule } from '@ngx-translate/core';
     TranslateModule
   ],
   templateUrl: './project-filtering.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './project-filtering.component.scss'
 })
 export class ProjectFilteringComponent {

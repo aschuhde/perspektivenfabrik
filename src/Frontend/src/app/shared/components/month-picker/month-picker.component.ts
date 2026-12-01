@@ -1,4 +1,4 @@
-import { Component, model } from '@angular/core';
+import { Component, model, ChangeDetectionStrategy } from '@angular/core';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatInputModule } from '@angular/material/input';
 import { FormsModule } from '@angular/forms';
@@ -12,6 +12,7 @@ import {provideLuxonDateAdapterMonth} from "../../tools/language-tools";
   imports: [MatFormFieldModule, MatInputModule, MatDatepickerModule, FormsModule, TranslateModule],
   templateUrl: './month-picker.component.html',
   styleUrl: './month-picker.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   providers: [provideLuxonDateAdapterMonth()]
 })
 export class MonthPickerComponent {

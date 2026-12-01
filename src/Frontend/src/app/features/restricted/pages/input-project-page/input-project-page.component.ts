@@ -1,4 +1,4 @@
-import {Component, inject} from '@angular/core';
+import {Component, inject, ChangeDetectionStrategy} from '@angular/core';
 import { NavigationBarFullComponent } from '../../../../shared/components/navigation-bar-full/navigation-bar-full.component';
 import { ProjectInput } from '../../models/project-input';
 import { InputProjectComponent } from '../../components/input-project/input-project.component';
@@ -16,6 +16,7 @@ import {Router} from "@angular/router";
   selector: 'app-input-project-page',
   imports: [NavigationBarFullComponent, InputProjectComponent],
   templateUrl: './input-project-page.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './input-project-page.component.scss'
 })
 export class InputProjectPageComponent {

@@ -1,4 +1,4 @@
-import { Component, HostBinding, input } from '@angular/core';
+import { Component, HostBinding, input, ChangeDetectionStrategy } from '@angular/core';
 import { NavigationComponent } from '../navigation/navigation.component';
 import { HomeRouteNames } from '../../../features/home/home-route-names';
 
@@ -7,6 +7,7 @@ import { HomeRouteNames } from '../../../features/home/home-route-names';
   selector: 'app-navigation-bar-full',
   imports: [NavigationComponent],
   templateUrl: './navigation-bar-full.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './navigation-bar-full.component.scss'
 })
 export class NavigationBarFullComponent {

@@ -1,4 +1,4 @@
-import {Component, inject} from '@angular/core';
+import {Component, inject, ChangeDetectionStrategy} from '@angular/core';
 import {ProjectInput} from "../../models/project-input";
 import {
   NavigationBarFullComponent
@@ -23,6 +23,7 @@ import {BASE_PATH} from "../../../../server/variables";
   selector: 'app-update-project-page',
   imports: [NavigationBarFullComponent, InputProjectComponent],
   templateUrl: './update-project-page.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './update-project-page.component.scss'
 })
 export class UpdateProjectPageComponent {

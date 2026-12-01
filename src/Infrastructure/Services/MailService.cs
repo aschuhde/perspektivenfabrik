@@ -1,5 +1,6 @@
 ﻿using Application.Configuration;
 using Infrastructure.Models;
+using MailKit;
 using MailKit.Net.Smtp;
 using MailKit.Security;
 using Microsoft.Extensions.Caching.Memory;

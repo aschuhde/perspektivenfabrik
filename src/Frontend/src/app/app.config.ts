@@ -2,7 +2,7 @@ import { ApplicationConfig } from '@angular/core';
 import { provideRouter, withInMemoryScrolling } from '@angular/router';
 
 import { routes } from './app.routes';
-import { provideClientHydration } from '@angular/platform-browser';
+import { provideClientHydration, withNoIncrementalHydration } from '@angular/platform-browser';
 import { provideApiService } from './server/configuration';
 import { HTTP_INTERCEPTORS, provideHttpClient, withFetch, withInterceptorsFromDi } from "@angular/common/http";
 import { BASE_PATH } from './server/variables';
@@ -26,7 +26,7 @@ export const appConfig: ApplicationConfig = {
   providers: [provideRouter(routes, withInMemoryScrolling({
       anchorScrolling: 'enabled',
       scrollPositionRestoration: 'enabled'
-  })), provideClientHydration(),
+  })), provideClientHydration(withNoIncrementalHydration()),
       { provide: HTTP_INTERCEPTORS, useClass: UniversalAppInterceptor, multi: true },    
       { provide: HTTP_INTERCEPTORS, useClass: LanguageAppInterceptor, multi: true },    
       provideApiService(), provideHttpClient(withFetch(), withInterceptorsFromDi()),

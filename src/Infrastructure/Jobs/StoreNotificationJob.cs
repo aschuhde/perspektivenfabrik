@@ -4,7 +4,7 @@ namespace Infrastructure.Jobs;
 
 public class StoreNotificationJob : IJob
 {
-  public Task Execute(IJobExecutionContext context)
+  public ValueTask Execute(IJobExecutionContext context, CancellationToken cancellationToken = default)
   {
     throw new NotImplementedException();
   }

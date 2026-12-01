@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import {FooterComponent} from "../../../home/components/footer/footer.component";
 import {TranslatePipe} from "@ngx-translate/core";
@@ -12,6 +12,7 @@ import {
     FooterComponent, TranslatePipe, NavigationBarFullComponent
   ],
   templateUrl: './forgot-password.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './forgot-password.component.scss'
 })
 export class ForgotPasswordComponent {

@@ -1,4 +1,4 @@
-import {Component, ElementRef, inject, ViewChild, PLATFORM_ID} from '@angular/core';
+import {Component, ElementRef, inject, ViewChild, PLATFORM_ID, ChangeDetectionStrategy} from '@angular/core';
 import { ApiService } from '../../../../server/api/api.service';
 import { ActivatedRoute, Router } from '@angular/router';
 import {RestrictedRouteNames} from "../../restricted-route-names";
@@ -20,6 +20,7 @@ import {
   selector: 'app-confirm-email',
     imports: [MatFormField, MatInput, FormsModule, MatIcon, TranslatePipe, FooterComponent, NavigationBarFullComponent],
   templateUrl: './confirm-email.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './confirm-email.component.scss'
 })
 export class ConfirmEmailComponent {

@@ -1,4 +1,4 @@
-import {Component, input, InputSignal} from '@angular/core';
+import {Component, input, InputSignal, ChangeDetectionStrategy} from '@angular/core';
 import { ProjectFilteringComponent } from '../project-filtering/project-filtering.component';
 import { ProjectListComponent } from '../project-list/project-list.component';
 import { TranslateModule } from '@ngx-translate/core';
@@ -7,6 +7,7 @@ import { TranslateModule } from '@ngx-translate/core';
   selector: 'app-project-section',
   imports: [ProjectFilteringComponent, ProjectListComponent, TranslateModule],
   templateUrl: './project-section.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './project-section.component.scss'
 })
 export class ProjectSectionComponent {

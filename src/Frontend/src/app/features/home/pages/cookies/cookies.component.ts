@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 import {
   NavigationBarFullComponent
 } from "../../../../shared/components/navigation-bar-full/navigation-bar-full.component";
@@ -10,6 +10,7 @@ import {LanguageService} from "../../../../core/services/language-service.servic
   imports: [NavigationBarFullComponent,
     FooterComponent],
   templateUrl: './cookies.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './cookies.component.scss'
 })
 export class CookiesComponent {

@@ -63,18 +63,20 @@ public sealed class ApplicationDbContext(DbContextOptions<ApplicationDbContext> 
     {
         modelBuilder.Entity<DbPerson>().OwnsOne(x => x.LastModifiedBy, y =>
             {
-                y.WithOwner();
+                y.WithOwner().Metadata.DeleteBehavior = DeleteBehavior.Cascade;
                 y.HasOne(e => e.Person)
                 .WithOne()
                 .HasForeignKey<DbEntityPersonLastModifiedByConnection>(e => e.PersonId)
-                .IsRequired(false);
+                .IsRequired(false)
+                .OnDelete(DeleteBehavior.NoAction);
         }).OwnsOne(x => x.CreatedBy, y =>
             {
-                y.WithOwner();
+                y.WithOwner().Metadata.DeleteBehavior = DeleteBehavior.Cascade;
                 y.HasOne(e => e.Person)
                 .WithOne()
                 .HasForeignKey<DbEntityPersonCreatedByConnection>(e => e.PersonId)
-                .IsRequired(false);
+                .IsRequired(false)
+                .OnDelete(DeleteBehavior.NoAction);
             }).HasDiscriminator<string>($"{nameof(DbPerson)}{DiscriminatorPostfix}")
         .HasValue<DbPerson>(nameof(DbPerson))
         .HasValue<DbUser>(nameof(DbUser));

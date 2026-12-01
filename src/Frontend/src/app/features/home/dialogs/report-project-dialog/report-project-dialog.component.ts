@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 import {MAT_DIALOG_DATA, MatDialogActions, MatDialogClose, MatDialogContent, MatDialogTitle } from '@angular/material/dialog';
 import { TranslateModule } from '@ngx-translate/core';
 import {JWTTokenService} from "../../../../core/services/jwt-token.service";
@@ -15,6 +15,7 @@ import { MatIcon } from '@angular/material/icon';
       MatDialogTitle, MatDialogContent, MatDialogActions, MatDialogClose, TranslateModule, MatFormField, FormsModule, MatInput, MatIcon
     ],
   templateUrl: './report-project-dialog.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './report-project-dialog.component.scss'
 })
 export class ReportProjectDialogComponent {

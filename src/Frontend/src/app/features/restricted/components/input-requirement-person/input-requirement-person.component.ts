@@ -1,4 +1,4 @@
-import { Component, inject, model, output } from '@angular/core';
+import { Component, inject, model, output, ChangeDetectionStrategy } from '@angular/core';
 import { MatDialog } from '@angular/material/dialog';
 import { MatIcon } from '@angular/material/icon';
 import { RequirementPersonInput } from '../../models/requirement-person-input';
@@ -11,6 +11,7 @@ import { TranslateModule } from '@ngx-translate/core';
   selector: 'app-input-requirement-person',
   imports: [FormsModule, MatIcon, MatAutocompleteModule, TranslateModule],
   templateUrl: './input-requirement-person.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './input-requirement-person.component.scss'
 })
 export class InputRequirementPersonComponent {

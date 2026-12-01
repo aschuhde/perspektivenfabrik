@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 import { LanguageService } from '../../../../core/services/language-service.service';
 import {
   GraphicSustainableProjectsComponent
@@ -42,6 +42,7 @@ import {IconSpiraleComponent} from "../../../../shared/components/icon-spirale/i
     IconSpiraleComponent
   ],
   templateUrl: './welcome-logo.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './welcome-logo.component.scss'
 })
 export class WelcomeLogoComponent {

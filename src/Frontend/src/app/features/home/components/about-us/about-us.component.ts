@@ -1,4 +1,4 @@
-import { Component, ElementRef, inject, makeStateKey, PLATFORM_ID, TransferState, ViewChild } from '@angular/core';
+import { Component, ElementRef, inject, makeStateKey, PLATFORM_ID, TransferState, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { MatIcon } from '@angular/material/icon';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import {shuffle} from "../../../../shared/tools/array-tools";
@@ -31,6 +31,7 @@ interface Partner{
   selector: 'app-about-us',
   imports: [TranslateModule, MatIcon, RouterLink, IconThreeHatsTiltedComponent, IconStarComponent, IconRainbowComponent, IconMountainComponent, SpeechBubbleComponent, InstaIconComponent],
   templateUrl: './about-us.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './about-us.component.scss'
 })
 export class AboutUsComponent {

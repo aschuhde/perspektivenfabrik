@@ -1,4 +1,4 @@
-import {Component, inject} from '@angular/core';
+import {Component, inject, ChangeDetectionStrategy} from '@angular/core';
 import {
   MAT_DIALOG_DATA,
   MatDialogActions,
@@ -16,6 +16,7 @@ import { TranslateModule } from '@ngx-translate/core';
   selector: 'app-requirement-persons-dialog',
   imports: [MatDialogTitle, MatDialogContent, MatDialogActions, MatDialogClose, RequirementPersonsComponent, TranslateModule],
   templateUrl: './requirement-persons-dialog.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './requirement-persons-dialog.component.scss'
 })
 export class RequirementPersonsDialogComponent {

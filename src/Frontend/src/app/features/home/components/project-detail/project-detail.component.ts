@@ -1,4 +1,4 @@
-import {Component, inject, model, SimpleChanges} from '@angular/core';
+import {Component, inject, model, SimpleChanges, ChangeDetectionStrategy} from '@angular/core';
 import { ApplicationModelsApiModelsApiProject } from '../../../../server/model/applicationModelsApiModelsApiProject';
 import { ApplicationModelsApiModelsApiLocationSpecification } from '../../../../server/model/applicationModelsApiModelsApiLocationSpecification';
 import { ApplicationModelsApiModelsApiTimeSpecification } from '../../../../server/model/applicationModelsApiModelsApiTimeSpecification';
@@ -51,6 +51,7 @@ import {MessageDialogComponent} from "../../../../shared/dialogs/message-dialog/
   selector: 'app-project-detail',
   imports: [ImageGalleryComponent, MatIconModule, TranslateModule, InstaIconComponent, GithubIconComponent, FacebookIconComponent],
   templateUrl: './project-detail.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './project-detail.component.scss'
 })
 export class ProjectDetailComponent {
